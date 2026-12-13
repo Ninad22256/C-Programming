@@ -1,0 +1,10 @@
+#include <stdio.h>
+
+int main()
+{
+    printf("Name: Ninad\n");
+    printf("Course: B.Sc. Data Science\n");
+    printf("College: Shri Shivaji Science College\n");
+
+    return 0;
+}
